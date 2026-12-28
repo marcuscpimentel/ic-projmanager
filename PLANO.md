@@ -1,6 +1,6 @@
 # Plano central das frentes
 
-Aprovado por Marcus em 27/12/2026 (rascunho 1). Atualização aprovada em 28/12/2026. Quem cuida: o ProjManager (Claude).
+Aprovado por Marcus em 27/12/2026 (rascunho 1). Atualizações aprovadas em 28/12/2026. Quem cuida: o ProjManager (Claude).
 
 ## Regras gerais
 - [Decisão] As quatro frentes andam em paralelo, com pelo menos um item por frente por semana. Se algo adiantar, o calendário adianta.
@@ -34,20 +34,21 @@ Aprovado por Marcus em 27/12/2026 (rascunho 1). Atualização aprovada em 28/12/
 
 ## Frente 3 — Acervo
 - Repositório: `ic-acervo`, com as fichas e os arquivos dos assets.
-- Caminho: (1) registro: Marcus apresenta o asset à IA, com o que ele é, o formato e como pode ser trabalhado; (2) o asset entra numa fila organizável; (3) transformação, com fila e controle, testada em clínicas fictícias.
+- Caminho: (1) registro: Marcus apresenta o asset à IA, com o que ele é, o formato e como pode ser trabalhado; (2) o asset entra numa fila organizável; (3) reprodução: o asset é refeito exatamente como é, no formato de saída (sempre Figma; sites e landing pages também em HTML). O acervo é iterativo: o registro acontece sempre que chegam assets novos, e a reprodução segue o planejamento da semana. A adaptação para clientes fictícios é da frente 4.
 - Onde está (27/12/2026): não começou. Os assets estão em abas.
 - [Pendência] Primeiro item: registrar o primeiro asset.
 
 - Marcos [Proposta, mês-alvo]:
   - Ficha de registro definida e primeiro asset registrado: janeiro de 2027.
   - Fila organizável com os primeiros 10 assets: fevereiro de 2027.
-  - Primeira transformação testada numa clínica fictícia: março de 2027.
+  - Primeiro asset reproduzido: março de 2027.
 
 ## Frente 4 — Produção
 - Repositório: `ic-producao`, com o que foi feito e postado, sem dados pessoais.
 - Caminho: degraus. Começa com o mínimo de processos e metas, sobe quando roda sem correção grande, e passa para o sistema quando o mHBOS estiver pronto para aquilo.
 - Onde está (27/12/2026): não começou.
 - [Pendência] Primeiro item: definir o degrau 1, quais processos e qual meta.
+- [Decisão] A adaptação dos assets reproduzidos pelo acervo para clínicas fictícias é feita aqui, como peças de portfólio (marketing da própria InovaClínicas), usando o processo "Ficha de cliente fictício" (decidido em 28/12/2026).
 
 - Marcos [Proposta, mês-alvo]:
   - Degrau 1 definido e rodando: janeiro de 2027.

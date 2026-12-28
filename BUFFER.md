@@ -3,7 +3,7 @@
 Um buffer só para as cinco frentes, em árvore:
 1. A frente, de 1 a 5.
 2. Os mesmos cinco grupos em todas as frentes: Regras · A fazer em fase específica · A fazer sem fase específica · Ligações com outras frentes · Informações, ideias e referências.
-3. Subgrupos próprios de cada frente quando ajudam: nas Regras da frente 2, o setor; em "A fazer em fase específica", no mHBOS, a fase do Git; nos processos, o processo e a etapa (entrevista, ajuste fino, testes); no acervo, registro, fila ou transformação; na produção, o degrau.
+3. Subgrupos próprios de cada frente quando ajudam: nas Regras da frente 2, o setor; em "A fazer em fase específica", no mHBOS, a fase do Git; nos processos, o processo e a etapa (entrevista, ajuste fino, testes); no acervo, registro, fila ou reprodução; na produção, o degrau.
 
 Cada item a fazer diz com quem fica: Marcus, Claude ou os dois.
 
@@ -292,7 +292,16 @@ Nenhum item.
 
 ### A fazer em fase específica
 
-Subgrupos: registro, fila ou transformação. Nenhum item.
+Subgrupos: registro, fila ou reprodução.
+
+#### Reprodução
+
+- **[Tarefa] Teste de fidelidade da reprodução**  
+  _Origem: Marcus, conversa de 28/12/2026 (pediu formas mais inteligentes de testar, com nova volta quando o teste der diferente)_  
+  Com quem: Claude  
+  **Momento:** detalhar quando for reproduzir o primeiro asset, para ver na prática.
+
+  [Proposta] Como o teste funcionaria: (1) imagem do original e da reprodução, do mesmo tamanho; nos sites, a página em celular e em computador; (2) comparação automática, que mostra onde os pixels mudaram, e uma leitura do Claude, que aponta o que mudou de verdade (fonte, espaçamento, cor, alinhamento); (3) se a diferença passar do limite, o Claude corrige e testa de novo; depois de três voltas sem chegar lá, vai para o Marcus com o que ficou diferente. O resultado entra no campo "Fidelidade ao original" da ficha.
 
 ### A fazer sem fase específica
 
@@ -301,7 +310,7 @@ Nenhum item.
 ### Ligações com outras frentes
 
 - **[Proposta] O que esta frente recebe da frente 4:** os assets que a produção usar sobem na fila.
-- **[Informação] Os testes da transformação** usam clínicas fictícias, que estão no artefato dos processos (frente 2).
+- **[Decisão] O que esta frente entrega para a frente 4:** os assets reproduzidos, exatamente como são. A adaptação para clínicas fictícias é feita na produção (decidido em 28/12/2026).
 
 ### Informações, ideias e referências
 
@@ -327,7 +336,7 @@ Nenhum item.
 
 - **[Informação] O que esta frente espera da frente 2:** os processos de cada degrau.
 - **[Informação] O que esta frente espera da frente 1:** a fase do mHBOS que assume cada degrau.
-- **[Proposta] O que esta frente usa da frente 3:** os assets do acervo que servirem para o que for produzido.
+- **[Decisão] O que esta frente recebe da frente 3:** os assets reproduzidos pelo acervo. A produção adapta esses assets para clínicas fictícias, como peças de portfólio (decidido em 28/12/2026).
 
 ### Informações, ideias e referências
 
